@@ -1,0 +1,1 @@
+Welcome to the Continuity wiki! Documentation of Continuity's features can be found here.
